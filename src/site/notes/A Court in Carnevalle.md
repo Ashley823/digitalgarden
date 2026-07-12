@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/a-court-in-carnevalle/","tags":["gardenEntry"],"created":"2026-07-01T18:30:59.400-07:00","updated":"2026-07-11T22:55:50.000-07:00","dg-note-properties":{"aliases":null}}
+{"dg-publish":true,"permalink":"/a-court-in-carnevalle/","tags":["gardenEntry"],"created":"2026-07-01T18:30:59.400-07:00","updated":"2026-07-12T01:18:40.000-07:00","dg-note-properties":{"aliases":null,"advanced":null}}
 ---
 
 >[!info] A Court in Carnevalle
